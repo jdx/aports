@@ -2,7 +2,7 @@
 # Contributor: Fabricio Silva <hi@fabricio.dev>
 # Maintainer: Robert Mongold <rtmongold@gmail.com>
 pkgname=mise
-pkgver=2026.12.6
+pkgver=2026.12.10
 pkgrel=0
 pkgdesc="Polyglot runtime and dev tool version manager"
 url="https://mise.jdx.dev/"
@@ -73,5 +73,5 @@ package() {
 }
 
 sha512sums="
-9a46a837dacd3d7a827ba795c4b84573bafbc8f1df838504b27256b483931d513b3033607dcfebf330e0b0543eb9ab663a47c228c2e6d6881de6f304e7397437  mise-2026.12.6.tar.gz
+f1699d0d915283b413f59769887734864f37c7f2561c0ea58589252560e42785be8217fdc3d3f2caa40d397a76c37b6b1d1e7ebc8ff212a49b0a1da056d41c4a  mise-2026.12.10.tar.gz
 "
